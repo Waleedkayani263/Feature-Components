@@ -1,4 +1,4 @@
-# Feature List Section – README
+# Feature List Section 
 
 This project is a Feature List Section built using **HTML5 and Tailwind CSS.**
 
@@ -29,6 +29,7 @@ This component shows information in a simple, visual way, helping users quickly 
 # Technologies Used
 
 HTML5
+
 Tailwind CSS (Via CDN)
 
 # Component Structure
@@ -68,6 +69,8 @@ Hover Interaction: Cards lift slightly to indicate interactivity
 Visual Hierarchy: Clear separation between icon, title, and description
 
 # Preview
+![Mobile VIew](preview1.png)
+![Desktop View](preview2.png)
 
 # How to Use
 
